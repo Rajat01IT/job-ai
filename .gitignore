@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+data/seen_jobs.sqlite
+data/seen_jobs.sqlite-shm
+data/seen_jobs.sqlite-wal
+data/resume.pdf
+data/profile.json
+data/resumes/
+data/generated/
+data/screenshots/
+data/browser_sessions/
+data/browser_profiles/
+data/backups/

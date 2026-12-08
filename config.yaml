@@ -1,0 +1,79 @@
+target_titles:
+  - Software Engineer
+  - Software Developer
+  - Python Developer
+  - Data Analyst
+  - Data Scientist
+  - AI Engineer
+  - Machine Learning Engineer
+  - Junior ML Engineer
+target_locations:
+  - Jaipur
+  - Gurgaon
+  - Delhi NCR
+  - Remote
+  - Anywhere in India
+remote_preference: true
+education: B.Tech Information Technology
+experience_level: Fresher / 0-1 years
+employment_types:
+  - Full-time
+  - Internship
+internships_enabled: false
+min_fit_score: 65
+daily_application_cap: 50
+daily_discovery_target: 40
+daily_application_limit: 10
+daily_schedule_enabled: true
+daily_schedule_hour: 9
+daily_schedule_minute: 0
+dry_run: true
+automation_mode: find_jobs
+auto_submit_authorized: false
+allow_generic_auto_apply: false
+emergency_stop: false
+resume_tailoring_enabled: true
+cover_letter_enabled: true
+duplicate_prevention_enabled: true
+allowed_companies: []
+excluded_companies: []
+minimum_salary: null
+allowed_sources: []
+require_company_approval: true
+require_application_type_approval: true
+rate_limit_delay_seconds: 1.0
+request_timeout_seconds: 20
+freshness_hours: 168
+
+# Public feeds and board identifiers only; the app never logs in or bypasses access controls.
+public_apis:
+  arbeitnow: true
+  himalayas: true
+  jobicy: true
+  remotive: false
+feeds:
+  - https://weworkremotely.com/categories/remote-programming-jobs.rss
+greenhouse_boards:
+  - gravitonresearchcapital
+  - startree
+  - rubrik
+  - databricks
+  - 6sense
+  - groww
+  - druva
+  - zenoti
+  - speechify
+  - gitlab
+lever_boards:
+  - paytm
+  - hevodata
+  - fampay
+  - cred
+  - meesho
+ashby_boards:
+  - sarvam
+  - aiprise
+  - level-ai
+  - plane
+  - composio
+  - supabase
